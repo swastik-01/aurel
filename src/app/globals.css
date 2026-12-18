@@ -1,0 +1,95 @@
+@import "tailwindcss";
+
+:root {
+  --titanium-white: #f3f5f8;
+  --titanium-panel: #e8ecf1;
+  --charcoal: #111317;
+  --charcoal-elevated: #191c22;
+  --silver: #c8cfd8;
+  --silver-muted: #767f8c;
+  --crimson: #e12d39;
+  --ink-dark: #111317;
+  --ink-light: #f3f5f8;
+}
+
+@theme inline {
+  --color-titanium: var(--titanium-white);
+  --color-titanium-panel: var(--titanium-panel);
+  --color-charcoal: var(--charcoal);
+  --color-charcoal-elevated: var(--charcoal-elevated);
+  --color-silver: var(--silver);
+  --color-silver-muted: var(--silver-muted);
+  --color-crimson: var(--crimson);
+  --font-display: var(--font-syne), system-ui, sans-serif;
+  --font-sans: var(--font-inter), system-ui, sans-serif;
+  --font-mono: var(--font-plex-mono), ui-monospace, monospace;
+}
+
+html {
+  background-color: var(--titanium-white);
+  color: var(--ink-dark);
+  scroll-behavior: auto;
+}
+
+body {
+  background-color: var(--titanium-white);
+  color: var(--ink-dark);
+  font-family: var(--font-sans);
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background-color: #111317;
+  color: #f3f5f8;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+:focus-visible {
+  outline: 2px solid var(--crimson);
+  outline-offset: 2px;
+}
+
+/* Precision architectural grid backdrop for daylight laboratory sections */
+.aero-grid-light {
+  background-image:
+    linear-gradient(to right, rgba(17, 19, 23, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(17, 19, 23, 0.05) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+.aero-grid-dark {
+  background-image:
+    linear-gradient(to right, rgba(200, 207, 216, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(200, 207, 216, 0.06) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #e8ecf1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #767f8c;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #111317;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
